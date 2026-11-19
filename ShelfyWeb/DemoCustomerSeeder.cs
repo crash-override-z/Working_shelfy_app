@@ -9,7 +9,6 @@ public static class DemoCustomerSeeder
     private static readonly (string Name, string Email)[] Customers =
     {
         ("Sukhampreet", "sukhampreet@example.com"),
-        ("Colin", "colin@example.com"),
         ("Himani", "himani@example.com"),
         ("Eliza", "eliza@example.com"),
         ("Joshua", "joshua@example.com"),
@@ -18,7 +17,11 @@ public static class DemoCustomerSeeder
         ("Clara", "clara@example.com"),
         ("Carlos", "carlos@example.com"),
         ("Metok", "metok@example.com"),
-        ("Sana", "sana@example.com")
+        ("Sana", "sana@example.com"),
+        ("Test", "test@example.com"),
+        ("Test1", "test1@example.com"),
+        ("Test2", "test2@example.com"),
+        ("Danica", "danica@example.com")
     };
 
     public static void Seed(ShelfyDbContext db, string password)
@@ -47,3 +50,4 @@ public static class DemoCustomerSeeder
         db.SaveChanges();
     }
 }
+
